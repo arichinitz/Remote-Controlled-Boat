@@ -1,6 +1,6 @@
 # Remote-Controlled Trash-Collecting Boat
 
-**2nd place, CIJE Hackathon [Verify: 2025 or 2026]** · Built in 5 hours
+**2nd place, CIJE Hackathon 2026** · Built in 5 hours
 
 A radio-controlled boat that collects floating trash (ping-pong balls) from a pool with a servo-driven scoop.
 
